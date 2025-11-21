@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+
+<html lang="de">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <title>Stromtarifvergleich | Jetzt Stromkosten senken | Dein
+Tarifrechner</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+  <!-- SEO: Meta Description -->
+
+  <meta name="description" content="Vergleiche jetzt Stromtarife,
+finde günstige Stromanbieter und senke deine Stromkosten. Einfach
+Postleitzahl und Verbrauch eingeben, Tarif auswählen und online
+wechseln. Zum jetzigen Zeitpunkt musst du deine Zähler nummer nicht eingeben!">
+
+
+  <!-- SEO: Canonical (falls du die finale URL kennst, anpassen) -->
+
+  <link rel="canonical" href="https://www.check24.de/stromtarifvergleich">
+
+
+  <!-- Open Graph (für Social Media / Messenger Vorschau) -->
+
+  <meta property="og:title" content="Stromtarifvergleich – Jetzt
+Stromkosten senken">
+
+  <meta property="og:description" content="Günstige Stromtarife finden
+und direkt online wechseln. Schnell, transparent und kostenlos. Zum jetzigen Zeitpunkt musst du deine Zähler nummer nicht eingeben! ">
+
+  <meta property="og:type" content="website">
+
+  <meta property="og:url" content="https://www.check24.de/stromtarifvergleich">
+
+  <meta property="og:image"
+content="https://www.check24.de/assets/stromvergleich-hero.jpg">
+
+
+  <!-- FAQ Schema (Rich Snippets) -->
+
+  <script type="application/ld+json">
+
+  {
+
+    "@context": "https://schema.org",
+
+    "@type": "FAQPage",
+
+    "mainEntity": [
+
+      {
+
+        "@type": "Question",
+
+        "name": "Warum sollte ich meinen Stromtarif regelmäßig vergleichen?",
+
+        "acceptedAnswer": {
+
+          "@type": "Answer",
+
+          "text": "Stromanbieter passen ihre Preise regelmäßig an.
+Durch einen Vergleich kannst du teure Altverträge vermeiden und auf
+günstigere Tarife wechseln, oft mit Ersparnissen von mehreren hundert
+Euro pro Jahr."
+
+        }
+
+      },
+
+      {
+
+        "@type": "Question",
+
+        "name": "Kostet mich der Stromtarifvergleich etwas?",
+
+        "acceptedAnswer": {
+
+          "@type": "Answer",
+
+          "text": "Der Stromtarifvergleich ist für dich kostenlos und
+unverbindlich. Für den Vertragswechsel fallen in der Regel keine
+zusätzlichen Kosten an."
+
+        }
+
+      },
+
+      {
+
+        "@type": "Question",
+
+        "name": "Wie funktioniert der Wechsel des Stromanbieters?",
+
+        "acceptedAnswer": {
+
+          "@type": "Answer",
+
+          "text": "Du gibst deine Postleitzahl und deinen
+Jahresverbrauch ein, wählst einen passenden Tarif und beauftragst den
+Wechsel online. Der neue Anbieter kündigt in den meisten Fällen deinen
+alten Vertrag für dich. Deine Stromversorgung ist durchgehend
+gesichert."
+
+        }
+
+      }
+
+    ]
+
+  }
+
+  </script>
+
+
+  <!-- Einfaches CSS für eine saubere Landing Page -->
+
+  <style>
+
+    :root {
+
+      --max-width: 960px;
+
+      --spacing: 20px;
+
+      --bg: #f5f5f5;
+
+      --white: #ffffff;
+
+      --border-radius: 10px;
+
+    }
+
+
+    * {
+
+      box-sizing: border-box;
+
+    }
+
+
+    body {
+
+      margin: 0;
+
+      font-family: system-ui, -apple-system, BlinkMacSystemFont,
+"Segoe UI", sans-serif;
+
+      background: var(--bg);
+
+      color: #222;
+
+      line-height: 1.5;
+
+    }
+
+
+    .page-wrapper {
+
+      max-width: var(--max-width);
+
+      margin: 0 auto;
+
+      padding: 24px 16px 40px;
+
+    }
+
+
+    header {
+
+      background: var(--white);
+
+      padding: 18px 20px;
+
+      border-radius: var(--border-radius);
+
+      margin-bottom: var(--spacing);
+
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      align-items: center;
+
+      gap: 12px 24px;
+
+      justify-content: space-between;
+
+    }
+
+
+    .logo {
+
+      font-weight: 700;
+
+      font-size: 1.1rem;
+
+      letter-spacing: 0.02em;
+
+color: #0066ff; /* schönes, kräftiges Blau */
+
+    }
+
+
+    nav a {
+
+      text-decoration: none;
+
+      margin-left: 16px;
+
+      font-size: 0.95rem;
+
+      color: #333;
+
+    }
+
+
+    nav a:hover {
+
+      text-decoration: underline;
+
+    }
+
+
+    .hero {
+
+      background: var(--white);
+
+      border-radius: var(--border-radius);
+
+      padding: 24px 20px 28px;
+
+      margin-bottom: var(--spacing);
+
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+
+    }
+
+
+    .hero-eyebrow {
+
+      font-size: 0.85rem;
+
+      text-transform: uppercase;
+
+      letter-spacing: 0.08em;
+
+      color: #888;
+
+      margin-bottom: 4px;
+
+    }
+
+
+    h1 {
+
+      font-size: 1.9rem;
+
+      margin: 0 0 10px;
+
+    }
+
+
+    .hero-subline {
+
+      font-size: 1.02rem;
+
+      margin: 0 0 16px;
+
+    }
+
+
+    .hero-badges {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      gap: 8px;
+
+      margin-bottom: 20px;
+
+      font-size: 0.85rem;
+
+    }
+
+
+    .badge {
+
+      background: #eef6ff;
+
+      border-radius: 999px;
+
+      padding: 6px 12px;
+
+      white-space: nowrap;
+
+    }
+
+
+    .hint {
+
+      font-size: 0.85rem;
+
+      color: #666;
+
+    }
+
+
+    .grid {
+
+      display: grid;
+
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1.4fr);
+
+      gap: var(--spacing);
+
+      margin-bottom: 32px;
+
+    }
+
+
+    @media (max-width: 800px) {
+
+      .grid {
+
+        grid-template-columns: 1fr;
+
+      }
+
+    }
+
+
+    .widget-box {
+
+      background: var(--white);
+
+      border-radius: var(--border-radius);
+
+      padding: 16px 14px 20px;
+
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+
+    }
+
+
+    .widget-box h2 {
+
+      font-size: 1.2rem;
+
+      margin-top: 0;
+
+      margin-bottom: 8px;
+
+    }
+
+
+    .widget-box p {
+
+      font-size: 0.9rem;
+
+      margin-top: 0;
+
+      margin-bottom: 10px;
+
+      color: #555;
+
+    }
+
+
+    /* Container für das Check24-Widget */
+
+    #c24pp-power-iframe {
+
+      margin-top: 8px;
+
+    }
+
+
+    .benefits, .how-it-works, .faq {
+
+      background: var(--white);
+
+      border-radius: var(--border-radius);
+
+      padding: 20px 18px 22px;
+
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+
+      margin-bottom: var(--spacing);
+
+    }
+
+
+    h2 {
+
+      font-size: 1.3rem;
+
+      margin-top: 0;
+
+      margin-bottom: 10px;
+
+    }
+
+
+    ul {
+
+      padding-left: 18px;
+
+      margin: 8px 0 0;
+
+    }
+
+
+    li {
+
+      margin-bottom: 6px;
+
+    }
+
+
+    .faq-item + .faq-item {
+
+      margin-top: 10px;
+
+      padding-top: 8px;
+
+      border-top: 1px solid #eee;
+
+    }
+
+
+    .faq-item h3 {
+
+      font-size: 1rem;
+
+      margin: 0 0 4px;
+
+    }
+
+
+    .faq-item p {
+
+      margin: 0;
+
+      font-size: 0.92rem;
+
+    }
+
+
+    footer {
+
+      font-size: 0.8rem;
+
+      color: #777;
+
+      text-align: center;
+
+      margin-top: 24px;
+
+      padding-bottom: 16px;
+
+    }
+
+
+    footer a {
+
+      color: inherit;
+
+      text-decoration: underline;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="page-wrapper">
+
+    <header>
+
+      <div class="logo">Bereitgestellt von CHECK24</div>
+
+      <nav>
+
+        <a href="#vorteile">Vorteile</a>
+
+        <a href="#vergleich">Stromtarif vergleichen</a>
+
+        <a href="#faq">FAQ</a>
+
+      </nav>
+
+    </header>
+
+
+    <main>
+
+      <section class="hero">
+
+        <div class="hero-eyebrow">Stromtarifvergleich</div>
+
+        <h1> Senke jetzt deine Stromkosten - in weniger als 2 Minuten </h1>
+
+        <p class="hero-subline">
+
+          Die meisten Haushalte zahlen zu viel für Strom.
+
+    Starte jetzt den Vergleich und finde in wenigen Minuten
+
+          einen günstigen Stromtarif: transparent, unabhängig und kostenlos.
+
+        </p>
+
+
+        <div class="hero-badges">
+
+          <span class="badge">✔ Kostenloser Stromvergleich</span>
+
+          <span class="badge">✔ Schneller Online-Wechsel</span>
+
+          <span class="badge">✔ Unverbindliche Tarifübersicht</span>
+		  
+		  <span class="badge">✔ Ohne Zählernummer zu kennen</span>
+
+        </div>
+
+
+        <p class="hint">
+
+          Hinweis: Der Vergleichsrechner wird von einem externen
+Partner bereitgestellt.
+
+          Deine Eingaben werden direkt und sicher über dessen System
+verarbeitet.
+
+Dein Tarif wird nicht automatisch gewechselt – du behältst jederzeit
+die Kontrolle
+
+        </p>
+
+      </section>
+
+
+      <section id="vergleich" class="grid">
+
+        <div class="widget-box">
+
+          <h2>Stromtarife online vergleichen</h2>
+
+          <p>
+
+            Starte jetzt deinen persönlichen Stromtarifvergleich.
+Halte dafür idealerweise deine
+
+            letzte Stromrechnung bereit (Verbrauch in kWh pro Jahr).
+Alternativ kannst du auch
+
+            mit einem typischen Durchschnittsverbrauch beginnen.
+
+          </p>
+
+
+          <!-- CHECK24 Snippet: BEGIN (von dir bereitgestellt) -->
+
+          <div style="width: 100%" id="c24pp-power-iframe"
+data-scrollto="begin"></div>
+
+          <script
+src="https://files.check24.net/widgets/auto/73811/c24pp-power-iframe/power-iframe.js"></script>
+
+          <!-- CHECK24 Snippet: END -->
+
+        </div>
+
+
+        <aside class="benefits" id="vorteile">
+
+          <h2>Deine Vorteile auf einen Blick</h2>
+
+          <ul>
+
+            <li><strong>Schnelle Ersparnis:</strong> Finde Tarife, mit
+denen du deine jährlichen Stromkosten deutlich senken kannst.</li>
+
+            <li><strong>Transparent & vergleichbar:</strong>
+Übersichtliche Darstellung von Grundpreis, Arbeitspreis und
+Vertragsbedingungen.</li>
+
+            <li><strong>Einfacher Wechsel:</strong> Den neuen
+Stromtarif kannst du direkt online beauftragen.</li>
+
+            <li><strong>Keine Versorgungsunterbrechung:</strong> Dein
+Strom fließt durchgehend – nur der Anbieter wechselt.</li>
+
+            <li><strong>Flexibel bleiben:</strong> Filtermöglichkeiten
+für kurze Laufzeiten, Preisgarantien und Ökostromtarife.</li>
+
+          </ul>
+
+        </aside>
+
+      </section>
+
+
+      <section class="how-it-works">
+
+        <h2>So funktioniert der Stromtarifvergleich</h2>
+
+        <ol>
+
+          <li><strong>Postleitzahl und Verbrauch eingeben:</strong> So
+ermittelt der Rechner passende Tarife für deinen Wohnort.</li>
+
+          <li><strong>Tarife vergleichen:</strong> Sortiere nach
+Preis, Empfehlungen, Vertragslaufzeit oder Ökostrom.</li>
+
+          <li><strong>Wunsch-Tarif auswählen:</strong> Alle wichtigen
+Vertragsdetails sind übersichtlich dargestellt.</li>
+
+          <li><strong>Online wechseln:</strong> Den Wechselauftrag
+bequem online ausfüllen und abschicken.</li>
+
+          <li><strong>Zurücklehnen:</strong> Der neue Anbieter kümmert
+sich in der Regel um Kündigung und Wechsel – für dich entsteht keine
+Versorgungslücke.</li>
+
+        </ol>
+
+      </section>
+
+
+      <section class="faq" id="faq">
+
+        <h2>Häufige Fragen zum Stromtarifvergleich</h2>
+
+
+        <div class="faq-item">
+
+          <h3>Ist der Stromvergleich wirklich unabhängig?</h3>
+
+          <p>
+
+            Der Vergleichsrechner zeigt dir Tarife verschiedener
+Stromanbieter. Je nach Partner
+
+            kann die Auswahl variieren, doch du erhältst eine
+transparente Übersicht über viele
+
+            relevante Angebote am Markt.
+
+          </p>
+
+        </div>
+
+
+        <div class="faq-item">
+
+          <h3>Welche Daten brauche ich für den Vergleich?</h3>
+
+          <p>
+
+            Ideal ist dein Jahresverbrauch in kWh aus der letzten
+Stromrechnung. Alternativ kannst
+
+            du auch über die Personenzahl im Haushalt und die
+Wohnungsgröße einen Richtwert nutzen.
+
+          </p>
+
+        </div>
+
+
+        <div class="faq-item">
+
+          <h3>Was passiert nach dem Wechselauftrag?</h3>
+
+          <p>
+
+            Nachdem du deinen neuen Tarif online beauftragt hast,
+bestätigt der neue Stromanbieter
+
+            den Wechsel und informiert dich über den Starttermin. Dein
+alter Vertrag wird – soweit
+
+            möglich – für dich gekündigt.
+
+          </p>
+
+        </div>
+
+      </section>
+
+    </main>
+
+
+    <footer>
+
+      © <!-- Jahr anpassen --> 2025 DeinStromvergleich.
+
+      <br>Hinweis: Es handelt sich nicht um eine Energieberatung im
+rechtlichen Sinne. Bitte prüfe die Tarifdetails des jeweiligen
+Anbieters vor Vertragsabschluss sorgfältig.
+
+    </footer>
+
+  </div>
+
+</body>
+
+</html>
